@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "oledfont.h": "c",
+        "usart2.h": "c",
+        "hw.h": "c"
+    }
+}
